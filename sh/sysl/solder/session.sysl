@@ -65,12 +65,12 @@ session(vm: &Vm, cursor: *Iterate[string])
 
         prints(out)
 
-        if !ends_a_line(out) then print("")
-        if fault != "" then print(fault)
+        if !ends_a_line(out) then println("")
+        if fault != "" then println(fault)
 
         if vm.quitting then break
 
         prints(if pending(vm) then ".... " else "solder> ")
 
-    print("")
+    println("")
 end session

@@ -149,7 +149,7 @@ underneath itself.
 
 ```
 dependencies {
-  solder { git = "github.com/sysl-lang/solder", version = "0.4.4" }
+  solder { git = "github.com/sysl-lang/solder", version = "0.4.5" }
 }
 ```
 
@@ -159,8 +159,8 @@ import sh.sysl.solder.*
 val vm = solder()
 
 run(vm, "DEF SQUARE DUP * END 7 SQUARE PR") match
-    Ok(_) -> print(drain(vm))
-    Err(f) -> print(describe(f))
+    Ok(_) -> println(drain(vm))
+    Err(f) -> println(describe(f))
 ```
 
 An interpreter is a value and carries the session: words defined by one call to `run` are there for

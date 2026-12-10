@@ -12,17 +12,18 @@
 // This is the block a *consumer* writes to reach it:
 //
 //     dependencies {
-//       solder { git = "github.com/sysl-lang/solder", version = "0.4.2" }
+//       solder { git = "github.com/sysl-lang/solder", version = "0.4.5" }
 //     }
 //
 // The coordinate names the package, `solder`; the module a program imports is `sh.sysl.solder`.
 
 package {
   name    = "solder"
-  version = "0.4.4"
+  version = "0.4.5"
 
-  // 0.6.0 is the floor: the `.to_string()` spelling and the `sysl.hocon` manifest name need it.
-  sysl    = "0.9.0"
+  // 0.19.0 is the floor: the sources call `println`, which that release made the name of the
+  // printing function.
+  sysl    = "0.19.0"
 }
 
 // **`heap = true`, and it is a decision rather than an oversight.** The dictionary grows as words are
